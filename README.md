@@ -254,6 +254,7 @@ Last updated 2026-12-21. [Browse all MCP servers on pluginboard.ai](https://plug
 - [**Airtable MCP**](https://pluginboard.ai/plugins/airtable-mcp) - Let your agent search and update Airtable records and build bases, tables, interfaces and automations, through Airtable's hosted MCP server. _by Airtable_
 - [**Egnyte MCP Server**](https://pluginboard.ai/plugins/egnyte-mcp) - Lets your agent search, read, summarize, upload and share the files in your Egnyte domain, within the permissions you already have. _by Egnyte_
 - [**Notion MCP**](https://pluginboard.ai/plugins/notion-mcp) - Lets your agent search, read, create and update the pages and databases in your Notion workspace, with your own permissions. _by Notion_
+- [**ReMynd MCP**](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ## Project management
 
